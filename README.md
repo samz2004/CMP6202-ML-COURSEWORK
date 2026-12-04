@@ -31,5 +31,15 @@ Can we predict whether a student will drop out, stay enrolled or graduate from t
 | `report/` | Report-related files |
 | `README.md` | This file |
 
+## How to run
+1. Open `notebooks/CMP6202_Coursework.ipynb` in Google Colab (use the "Open in Colab" link or upload the file).
+2. Click Runtime → Run all.
+3. When asked, allow access to Google Drive. A `CMP6202/datasets` folder is created automatically and a raw copy of the data is saved there.
+4. The dataset is downloaded automatically from the UCI Machine Learning Repository using `ucimlrepo` (dataset id 697). A raw copy is also included in `data/students_dropout_raw.csv`.
+5. Required libraries are listed in `requirements.txt` (all are pre-installed in Colab except `ucimlrepo`, which the notebook installs).
+
+## Data and licence
+Predict Students' Dropout and Academic Success (Realinho et al., 2021), UCI Machine Learning Repository, CC BY 4.0. https://doi.org/10.24432/C5MC89
+
 ## Author
 Student number: [22162303]
